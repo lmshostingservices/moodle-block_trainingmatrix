@@ -46,6 +46,17 @@ class block_trainingmatrix extends block_base {
             return $this->content;
         }
 
+        // The aggregate service includes enrolments without requiring a Matrix position.
+        // Keep the existing compliance presentation for installations without the service.
+        if (class_exists('\\local_trainingmatrix\\learner_training')) {
+            if (has_capability('local/trainingmatrix:view', context_system::instance())) {
+                $this->content->text = \local_trainingmatrix\output\learner_view::block(
+                    \local_trainingmatrix\learner_training::get()
+                );
+            }
+            return $this->content;
+        }
+
         $compliance = local_trainingmatrix_get_staff_compliance($USER->id);
 
         if (!$compliance) {

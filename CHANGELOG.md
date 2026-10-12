@@ -1,3 +1,9 @@
+## [1.2.6] - 2026-10-12
+
+- Connect the learner block to the integrated My Training view.
+- Require the compatible Training Matrix parent release.
+- Align the declared compatibility target with the training suite.
+
 ## [v1.2.2] - 2025-12-23
 
 ### Security
