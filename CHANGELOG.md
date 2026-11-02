@@ -1,3 +1,17 @@
+## [1.2.8] - 2026-11-02
+
+Tested on Moodle 4.5, 5.0, 5.1, 5.2 and 5.3.
+
+- Removed ~280 lines of unreachable legacy rendering (hard-coded English, inline <style>).
+- Card styling is loaded through the plugin stylesheet rather than a <link> inside the page body.
+- Requires Training Matrix 1.0.21; supported range 4.5–5.3.
+
+## [1.2.7] - 2026-10-12
+
+- Graduate the approved premium-light learner design with all enrolled courses, native expandable details, search and filters.
+- Show only authorised stored Certificate Pro PDF downloads alongside matching courses.
+- Require Training Matrix 1.0.19.
+
 ## [1.2.6] - 2026-10-12
 
 - Connect the learner block to the integrated My Training view.

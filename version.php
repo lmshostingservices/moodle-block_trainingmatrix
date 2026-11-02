@@ -26,11 +26,11 @@
 defined('MOODLE_INTERNAL') || die();
 
 $plugin->component = 'block_trainingmatrix';
-$plugin->version   = 2026101201;
-$plugin->requires  = 2024042200; // Moodle 4.4.
-$plugin->supported  = [404, 502];
+$plugin->version   = 2026110200;
+$plugin->requires  = 2024042200; // Moodle 4.4 (tested on 4.5–5.3).
+$plugin->supported = [405, 503]; // Moodle 4.5 to 5.3.
 $plugin->maturity  = MATURITY_STABLE;
-$plugin->release   = '1.2.6';
+$plugin->release   = '1.2.8';
 $plugin->dependencies = [
-    'local_trainingmatrix' => 2026101201,
+    'local_trainingmatrix' => 2026110200,
 ];
