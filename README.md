@@ -1,8 +1,17 @@
 # My Training Progress Block
 
+## Summary
+
 This free learner companion block connects the Moodle dashboard to AI Training
 Matrix's personal My Training view, helping learners find their training and
 review course and credential status.
+
+## Description
+
+The block sits on a learner's Moodle dashboard and shows their own training
+progress from AI Training Matrix, with a link to the full My Training view.
+It stores no data of its own and relies on the parent plugin's access and
+evidence checks.
 
 ## Features
 

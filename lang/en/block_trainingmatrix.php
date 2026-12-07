@@ -25,7 +25,7 @@
 defined('MOODLE_INTERNAL') || die();
 
 $string['pluginname'] = 'My Training Progress';
+$string['privacy:metadata'] = 'The Training Progress block only displays training data stored by the AI Training Matrix plugin.';
 $string['trainingmatrix'] = 'AI Training Matrix';
 $string['trainingmatrix:addinstance'] = 'Add a new Training Progress block';
 $string['trainingmatrix:myaddinstance'] = 'Add a new Training Progress block to Dashboard';
-$string['privacy:metadata'] = 'The Training Progress block only displays training data stored by the AI Training Matrix plugin.';

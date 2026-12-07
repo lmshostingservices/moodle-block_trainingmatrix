@@ -1,3 +1,7 @@
+## [1.2.9] - 2026-12-07
+
+- Code-quality release: passes Moodle's plugin checks (coding style, documentation comments, stylesheet). No changes to features or settings.
+
 ## [1.2.8] - 2026-11-02
 
 Tested on Moodle 4.5, 5.0, 5.1, 5.2 and 5.3.

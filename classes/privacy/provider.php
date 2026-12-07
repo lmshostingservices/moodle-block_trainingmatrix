@@ -26,7 +26,17 @@ namespace block_trainingmatrix\privacy;
 
 use core_privacy\local\metadata\null_provider;
 
+/**
+ * Privacy subsystem implementation for block_trainingmatrix.
+ *
+ * The block stores no personal data of its own.
+ */
 class provider implements null_provider {
+    /**
+     * Get the language string identifier explaining why this plugin stores no data.
+     *
+     * @return string
+     */
     public static function get_reason(): string {
         return 'privacy:metadata';
     }
